@@ -1,0 +1,4 @@
+{
+  "before": {"parse[small]": 0.0124, "parse[large]": 0.0281, "render": 0.08},
+  "after": {"render": 0.07, "parse[large]": 0.035, "parse[small]": 0.011}
+}

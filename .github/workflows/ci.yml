@@ -1,10 +1,16 @@
 name: Synthetic timing tests
-'on': [pull_request, merge_group]
+'on':
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
   test:
+    name: timing-tests
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:

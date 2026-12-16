@@ -1,0 +1,17 @@
+name: Tool idea
+description: Suggest a general-purpose engineering utility
+title: "Idea: "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Use case and current workaround
+      description: Explain what existing tools lack. Use public or synthetic examples only.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Smallest useful change and test
+    validations:
+      required: true

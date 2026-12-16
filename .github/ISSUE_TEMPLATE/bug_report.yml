@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible problem using public or synthetic inputs
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: Report suspected security issues privately; see SECURITY.md. Never paste private data, credentials or CI logs.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Include the tool revision, command, and a small synthetic input.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

@@ -1,4 +1,9 @@
-# Timing delta
+# Research tools
+
+Small, reusable engineering utilities with synthetic examples. See
+[Contributing](CONTRIBUTING.md) for the public-content boundary.
+
+## Timing delta
 
 Compare two sets of elapsed times in seconds. This is an offline summary for a
 person to read. It does not decide whether a job passed or establish that two
@@ -13,9 +18,8 @@ python3 -I -B -S test_timing_delta.py
 
 The first command prints the single line in `expected.json`. For example,
 `parse` took 0.040 seconds before and 0.046 after, an increase of 0.006.
-The second checks the example and refusal behavior. The optional
-`ci.yml.example` shows a manual GitLab CI job for an isolated shell executor.
-It needs only these files and Python. No credentials or network are required.
+The second checks the example and refusal behavior. The CLI and its tests need
+only these files and Python. No credentials or network are required.
 
 ## Input and output
 
